@@ -1,0 +1,16 @@
+[
+    {
+        "modid": "openeeprom",
+        "name": "OpenEEPROM",
+        "description": "add customized eeprom",
+        "version": "${version}",
+        "mcversion": "${mcversion}",
+        "url": "",
+        "updateUrl": "",
+        "authorList": ["Grahmindol"],
+        "credits": "",
+        "logoFile": "",
+        "screenshots": [],
+        "dependencies": []
+    }
+]
